@@ -1,0 +1,14 @@
+{
+  "name": "vigu-celebration",
+  "version": "1.0.0",
+  "description": "Vigu Celebration private theatre & event atelier storefront with authenticated Owner Admin Portal.",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/run-tests.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vigu Celebration | Private Theatre &amp; Bespoke Event Atelier</title>
+  <meta
+    name="description"
+    content="Vigu Celebration offers luxury private theatre celebration suites, bespoke balloon installations, themed birthday setups, romantic anniversary decor, baby showers, Haldi/Mehndi, and corporate events."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,400&family=Marcellus&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <!-- Sticky Dual-Row Editorial Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__top container">
+      <div class="navbar__brand-group">
+        <button
+          class="icon-circle-btn"
+          id="menuToggleBtn"
+          type="button"
+          aria-label="Open quick navigation menu"
+          aria-expanded="false"
+          aria-controls="quickMenuDrawer"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="15" y2="17"></line>
+          </svg>
+        </button>
+
+        <a href="#top" class="brand-logo" aria-label="Vigu Celebration Home">
+          <span class="brand-logo__crest">
+            <img id="siteLogoImg" src="" alt="Brand Logo" hidden />
+            <span class="brand-logo__monogram" id="siteLogoMonogram" aria-hidden="true">VC</span>
+          </span>
+          <span class="brand-logo__text">
+            <span class="brand-logo__name" data-brand-name>VIGU CELEBRATION</span>
+            <span class="brand-logo__sub" data-brand-tagline>Private Theatre &amp; Event Atelier</span>
+          </span>
+        </a>
+      </div>
+
+      <!-- Live Search Bar -->
+      <div class="navbar__search" role="search">
+        <svg class="navbar__search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input
+          type="search"
+          id="globalSearchInput"
+          placeholder="Search theatre, birthday, haldi..."
+          autocomplete="off"
+          aria-label="Search packages and services"
+        />
+        <button type="button" id="clearSearchBtn" class="navbar__search-clear" aria-label="Clear search" hidden>&times;</button>
+        <div class="search-results-popover" id="searchResultsPopover" hidden></div>
+      </div>
+
+      <!-- Utility Actions -->
+      <div class="navbar__actions">
+        <a href="#how-it-works" class="icon-circle-btn hide-mobile" title="How It Works" aria-label="How It Works">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+          </svg>
+        </a>
+        <a href="tel:+916360411377" class="btn-navy-outline navbar__phone-btn hide-tablet" data-phone-link>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <span data-phone-text>+91 63604 11377</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Desktop Category Pill Strip -->
+    <nav class="navbar__pills container" aria-label="Primary Categories">
+      <a href="#private-theatre" class="nav-pill nav-pill--gold">Private Theatre</a>
+      <a href="#occasions" class="nav-pill">All Occasions</a>
+      <a href="#cat-kids-birthday" class="nav-pill">Kids &amp; Birthday</a>
+      <a href="#cat-themes" class="nav-pill">Theme Setups</a>
+      <a href="#cat-anniversary" class="nav-pill">Anniversary</a>
+      <a href="#cat-baby" class="nav-pill">Welcome Baby</a>
+      <a href="#cat-haldi-house" class="nav-pill">Haldi &amp; Mehndi</a>
+      <a href="#cat-housewarming" class="nav-pill">House Warming</a>
+      <a href="#cat-addons" class="nav-pill">Activities &amp; Photo</a>
+      <a href="#budget-planner" class="nav-pill">Budget Planner</a>
+      <a href="#portfolio" class="nav-pill">Gallery</a>
+    </nav>
+  </header>
+
+  <!-- Quick Menu Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="quick-drawer" id="quickMenuDrawer" aria-hidden="true">
+    <div class="quick-drawer__header">
+      <div class="brand-logo__text">
+        <span class="brand-logo__name" data-brand-name>VIGU CELEBRATION</span>
+        <span class="brand-logo__sub">Navigation &amp; Tools</span>
+      </div>
+      <button type="button" class="icon-circle-btn" id="closeDrawerBtn" aria-label="Close navigation menu">&times;</button>
+    </div>
+    <div class="quick-drawer__links">
+      <a href="#private-theatre" class="drawer-link">Private Theatre</a>
+      <a href="#occasions" class="drawer-link">Explore Occasions</a>
+      <a href="#offersSection" class="drawer-link">Seasonal Offers</a>
+      <a href="#signature-packages" class="drawer-link">Signature Collections</a>
+      <a href="#cat-kids-birthday" class="drawer-link">Kids &amp; Birthday Packages</a>
+      <a href="#cat-themes" class="drawer-link">Theme Installations</a>
+      <a href="#cat-anniversary" class="drawer-link">Anniversary &amp; Romantic</a>
+      <a href="#cat-baby" class="drawer-link">Oh Baby &amp; Baby Shower</a>
+      <a href="#cat-haldi-house" class="drawer-link">Haldi &amp; Mehndi</a>
+      <a href="#cat-housewarming" class="drawer-link">Traditional House Warming</a>
+      <a href="#budget-planner" class="drawer-link">Interactive Budget Estimator</a>
+      <a href="#portfolio" class="drawer-link">Real Celebrations Gallery (114+)</a>
+      <a href="#policies" class="drawer-link">Booking &amp; Cancellation Policies</a>
+    </div>
+    <div class="quick-drawer__footer">
+      <p class="muted-label">Direct Atelier Desk</p>
+      <a href="tel:+916360411377" class="drawer-phone" data-phone-link data-phone-text>+91 63604 11377</a>
+      <button type="button" class="btn-primary full-width" data-open-booking="Custom Event Inquiry">
+        Book Free Consultation
+      </button>
+    </div>
+  </aside>
+
+  <main id="top">
+    <!-- Hero Banner Carousel -->
+    <section class="hero-wrapper" aria-label="Featured Celebrations">
+      <!-- Floating Decorative Gold Balloon SVGs -->
+      <svg class="hero-decor hero-decor--left" viewBox="0 0 120 220" fill="none" aria-hidden="true">
+        <ellipse cx="55" cy="65" rx="34" ry="42" stroke="#c9a84c" stroke-opacity="0.35" stroke-width="1.5" fill="#c9a84c" fill-opacity="0.06" />
+        <path d="M55 107 C58 135, 45 160, 56 205" stroke="#c9a84c" stroke-opacity="0.3" stroke-width="1.2" stroke-dasharray="3 3" />
+        <ellipse cx="90" cy="115" rx="20" ry="26" stroke="#c9a84c" stroke-opacity="0.28" stroke-width="1.2" fill="#c9a84c" fill-opacity="0.04" />
+        <path d="M90 141 C92 162, 82 182, 88 212" stroke="#c9a84c" stroke-opacity="0.24" stroke-width="1" />
+      </svg>
+      <svg class="hero-decor hero-decor--right" viewBox="0 0 120 220" fill="none" aria-hidden="true">
+        <ellipse cx="65" cy="58" rx="32" ry="40" stroke="#c9a84c" stroke-opacity="0.35" stroke-width="1.5" fill="#c9a84c" fill-opacity="0.06" />
+        <path d="M65 98 C60 130, 74 162, 62 206" stroke="#c9a84c" stroke-opacity="0.3" stroke-width="1.2" stroke-dasharray="3 3" />
+        <circle cx="32" cy="112" r="14" stroke="#c9a84c" stroke-opacity="0.28" stroke-width="1.2" fill="#c9a84c" fill-opacity="0.05" />
+      </svg>
+
+      <div class="container hero-container">
+        <div class="hero-carousel" id="heroCarousel">
+          <div class="hero-slides" id="heroSlides">
+            <!-- Slide 1 (Main Flagship: Private Theatre & Bespoke Decor) -->
+            <article class="hero-slide is-active">
+              <div class="hero-slide__content">
+                <span class="tag hero-tag">Private Theatre &amp; Event Atelier &bull; 5.0&#9733; Rated</span>
+                <h1 id="heroMainHeading">Private Theatre &amp; Bespoke Celebrations</h1>
+                <p id="heroMainSubtitle">
+                  Celebrate inside our luxury private mini-cinema suites with 4K projection, custom balloon arches, and candlelit styling—or book our decorators to transform your home or banquet hall.
+                </p>
+                <div class="hero-slide__cta">
+                  <a href="#private-theatre" class="btn-primary">Explore Private Theatre</a>
+                  <button type="button" class="btn-navy-outline" data-open-booking="Private Theatre / Custom Setup">
+                    Book Consultation
+                  </button>
+                </div>
+                <div class="hero-stats">
+                  <div><strong>2–6 Guests</strong><span>Private Cinema</span></div>
+                  <div><strong>&#8377;2,499</strong><span>Theatre From</span></div>
+                  <div><strong>43+</strong><span>Decor Setups</span></div>
+                  <div><strong>Same-Day</strong><span>Setup Ready</span></div>
+                </div>
+              </div>
+              <div class="hero-slide__visual">
+                <div class="hero-visual-frame">
+                  <img
+                    src="./assets/theatre-celebration.jpg"
+                    alt="Vigu Celebration Private Theatre &amp; Celebration Suite"
+                  />
+                  <div class="hero-floating-card">
+                    <span class="hero-floating-card__eyebrow">Private Screening &bull; Sample Preview</span>
+                    <strong>Vigu Cozy Private Theatre</strong>
+                    <span>From &#8377;2,499 <del>&#8377;3,499</del></span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Slide 2 -->
+            <article class="hero-slide">
+              <div class="hero-slide__content">
+                <span class="tag hero-tag">Milestone Birthdays &amp; Kids Themes</span>
+                <h1>Dreamlike Worlds Built Around Your Story</h1>
+                <p>
+                  From intimate pastel arches starting at &#8377;1,399 to grand Princess, Space, Cocomelon, and Butterfly installations with games, photography, and live food counters.
+                </p>
+                <div class="hero-slide__cta">
+                  <a href="#cat-themes" class="btn-primary">Browse Themes</a>
+                  <a href="#budget-planner" class="btn-navy-outline">Estimate Budget</a>
+                </div>
+                <div class="hero-stats">
+                  <div><strong>&#8377;1,399</strong><span>Starting Price</span></div>
+                  <div><strong>3–5 Hrs</strong><span>Precision Setup</span></div>
+                  <div><strong>55+</strong><span>Birthday Works</span></div>
+                </div>
+              </div>
+              <div class="hero-slide__visual">
+                <div class="hero-visual-frame">
+                  <img
+                    src="https://balloonmasters.github.io/balloonmasters/group/theme4.jpeg"
+                    alt="Luxury Butterfly Theme Balloon Installation by Vigu Celebration"
+                  />
+                  <div class="hero-floating-card">
+                    <span class="hero-floating-card__eyebrow">Signature Setup</span>
+                    <strong>Butterfly Grand Atelier</strong>
+                    <span>&#8377;29,999 <del>&#8377;40,000</del></span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Slide 3 -->
+            <article class="hero-slide">
+              <div class="hero-slide__content">
+                <span class="tag hero-tag">Tradition Meets Contemporary Grace</span>
+                <h1>Haldi, Mehndi &amp; Sacred House Warmings</h1>
+                <p>
+                  Lush marigold florals, traditional pooja room garlands, heritage entrance chapras, and luminous Haldi &amp; Mehndi stages tailored to elevate every family ritual.
+                </p>
+                <div class="hero-slide__cta">
+                  <a href="#cat-haldi-house" class="btn-primary">View Floral &amp; Haldi</a>
+                  <button type="button" class="btn-navy-outline" data-open-booking="Traditional Floral / House Warming">
+                    Request Floral Quote
+                  </button>
+                </div>
+                <div class="hero-stats">
+                  <div><strong>Fresh</strong><span>Floral Styling</span></div>
+                  <div><strong>&#8377;5,999</strong><span>Haldi Tiers From</span></div>
+                  <div><strong>Custom</strong><span>Entrance Chapras</span></div>
+                </div>
+              </div>
+              <div class="hero-slide__visual">
+                <div class="hero-visual-frame">
+                  <img
+                    src="https://balloonmasters.github.io/balloonmasters/group/haldi4.jpeg"
+                    alt="Luxury Haldi and Mehndi Stage Decoration"
+                  />
+                  <div class="hero-floating-card">
+                    <span class="hero-floating-card__eyebrow">Festive Atelier</span>
+                    <strong>Luxury Haldi / Mehndi</strong>
+                    <span>&#8377;21,999 <del>&#8377;28,000</del></span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Carousel Controls (Centered below slide for zero overlap) -->
+          <div class="hero-controls">
+            <button type="button" class="hero-nav" id="heroPrev" aria-label="Previous slide">&#8249;</button>
+            <div class="hero-dots" id="heroDots" role="tablist" aria-label="Hero slide pagination"></div>
+            <button type="button" class="hero-nav" id="heroNext" aria-label="Next slide">&#8250;</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scalloped Gold Accent Wave -->
+      <div class="hero-wave" aria-hidden="true"></div>
+    </section>
+
+    <!-- Midnight Navy Announcement Marquee -->
+    <div class="homepage__marquee" role="region" aria-label="Service Highlights">
+      <div class="homepage__marquee-track" id="marqueeTrack"></div>
+    </div>
+
+    <!-- Main Feature: Intimate Private Theatre -->
+    <section class="theatre-section section" id="private-theatre">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="tag">OUR INTIMATE PRIVATE CINEMA</span>
+          <h2>Vigu Cozy Private Theatre</h2>
+          <p class="section-subtitle">
+            Host intimate surprise birthdays, proposals, anniversaries, and movie nights inside our cozy private theatre—styled exclusively for your moment. <em>(Sample preview shown; real venue photos updating soon.)</em>
+          </p>
+        </div>
+        <div class="theatre-grid" id="theatreSuitesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Dynamic Festive Offers Section (Managed from Admin Portal) -->
+    <section class="offers-band section-sm" id="offersSection" hidden>
+      <div class="container">
+        <div class="section-header-inline">
+          <div>
+            <span class="tag">SEASONAL SPECIALS</span>
+            <h2>Exclusive Celebration Offers</h2>
+          </div>
+        </div>
+        <div class="offers-grid" id="offersGrid"></div>
+      </div>
+    </section>
+
+    <!-- Explore Our Occasions (12 Original Categories) -->
+    <section class="collections section-sm" id="occasions">
+      <div class="container">
+        <div class="section-header-inline">
+          <div>
+            <span class="tag">CURATED FOR EVERY MILESTONE</span>
+            <h2>Explore Our Occasions</h2>
+          </div>
+          <a href="#cat-kids-birthday" class="btn-navy-outline btn-sm">Browse All Catalog</a>
+        </div>
+        <div class="collections__track" id="occasionsTrack"></div>
+      </div>
+    </section>
+
+    <!-- Category Carousels (Populated dynamically from js/data.js) -->
+    <div id="categoryStripsContainer"></div>
+
+    <!-- Signature Packages (Warm Ivory Section) -->
+    <section class="packages section" id="signature-packages">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="tag">THE COLLECTION</span>
+          <h2><span data-brand-title>Vigu Celebration</span> Signature Packages</h2>
+          <p class="section-subtitle">
+            Complete, studio-finished celebration installations designed for unforgettable photography and effortless hosting.
+          </p>
+        </div>
+
+        <div class="packages__grid" id="signaturePackagesGrid"></div>
+
+        <div class="section-footer-cta">
+          <a href="#budget-planner" class="btn-navy-outline">Customize Your Own Setup &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Budget & Event Customizer -->
+    <section class="planner section" id="budget-planner">
+      <div class="container">
+        <div class="planner__wrapper">
+          <div class="planner__intro">
+            <span class="tag">BESPOKE ESTIMATOR</span>
+            <h2>Design Your Event Budget</h2>
+            <p>
+              Select your occasion, venue scale, and optional entertainment or culinary add-ons to preview an instant transparent estimate—then send your brief straight to our stylists on WhatsApp.
+            </p>
+            <ul class="planner__assurances">
+              <li>&#10022; Dedicated 3–5 hour pre-event installation window</li>
+              <li>&#10022; Optional Balloon Shine Enhancer for outdoor &amp; daytime venues</li>
+              <li>&#10022; Next-day seamless prop &amp; structure collection</li>
+            </ul>
+          </div>
+
+          <form class="planner__card" id="budgetPlannerForm">
+            <div class="planner__field">
+              <label for="plannerOccasion">1. Celebration Type</label>
+              <select id="plannerOccasion">
+                <option value="theatre">Private Theatre Celebration Slot (Base ₹2,499+)</option>
+                <option value="kids">Kids &amp; Birthday Party (Base ₹1,399+)</option>
+                <option value="theme">Grand Theme Backdrop (Base ₹5,499+)</option>
+                <option value="anniversary">Anniversary &amp; Romantic Room (Base ₹2,299+)</option>
+                <option value="baby">Welcome Baby &amp; Baby Shower (Base ₹2,199+)</option>
+                <option value="haldi">Haldi / Mehndi Stage (Base ₹5,999+)</option>
+                <option value="housewarming">Traditional House Warming &amp; Florals (Base ₹4,500+)</option>
+                <option value="corporate">Corporate / Commercial Launch (Base ₹7,500+)</option>
+              </select>
+            </div>
+
+            <div class="planner__field">
+              <label>2. Styling Scale</label>
+              <div class="scale-pills" role="radiogroup" aria-label="Styling Scale">
+                <label class="scale-pill">
+                  <input type="radio" name="plannerScale" value="intimate" checked />
+                  <span>Intimate Home</span>
+                </label>
+                <label class="scale-pill">
+                  <input type="radio" name="plannerScale" value="signature" />
+                  <span>Signature Hall</span>
+                </label>
+                <label class="scale-pill">
+                  <input type="radio" name="plannerScale" value="luxury" />
+                  <span>Grand Bespoke</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="planner__field">
+              <label>3. Curated Add-Ons</label>
+              <div class="addons-grid">
+                <label class="addon-check">
+                  <input type="checkbox" value="Photography" data-cost="3500" />
+                  <span>Event Photography</span>
+                  <span class="addon-price">+&#8377;3,500</span>
+                </label>
+                <label class="addon-check">
+                  <input type="checkbox" value="Fun Entertainers / Mascot" data-cost="2500" />
+                  <span>Fun Entertainers</span>
+                  <span class="addon-price">+&#8377;2,500</span>
+                </label>
+                <label class="addon-check">
+                  <input type="checkbox" value="Games Stalls & Kids Activities" data-cost="3000" />
+                  <span>Games &amp; Activities</span>
+                  <span class="addon-price">+&#8377;3,000</span>
+                </label>
+                <label class="addon-check">
+                  <input type="checkbox" value="Live Eateries Counter" data-cost="4000" />
+                  <span>Live Eateries</span>
+                  <span class="addon-price">+&#8377;4,000</span>
+                </label>
+                <label class="addon-check">
+                  <input type="checkbox" value="Balloon Shine Enhancer (Outdoor)" data-cost="600" />
+                  <span>Outdoor Shine Enhancer</span>
+                  <span class="addon-price">+&#8377;600</span>
+                </label>
+                <label class="addon-check">
+                  <input type="checkbox" value="Curated Return Gifts" data-cost="2000" />
+                  <span>Return Gifts</span>
+                  <span class="addon-price">+&#8377;2,000</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="planner__summary">
+              <div>
+                <span class="muted-label">Estimated Investment</span>
+                <div class="planner__estimate" id="plannerEstimateDisplay">&#8377;1,399 – &#8377;2,500</div>
+              </div>
+              <button type="submit" class="btn-primary">Send Brief on WhatsApp</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- From Vision to Celebration -->
+    <section class="hiw section" id="how-it-works">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="tag">OUR PROCESS</span>
+          <h2>From Vision to Celebration</h2>
+        </div>
+        <div class="hiw__grid">
+          <article class="hiw__step">
+            <div class="hiw__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </div>
+            <h3>1. Browse &amp; Curate</h3>
+            <p>
+              Explore over 43 curated balloon, floral, and theme packages—or mix photography, games stalls, and live food counters to suit your guest list.
+            </p>
+          </article>
+          <article class="hiw__step">
+            <div class="hiw__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </div>
+            <h3>2. Lock Your Slot</h3>
+            <p>
+              Share your event date, venue type (indoor or outdoor), and color palette on WhatsApp. Same-day bookings are accommodated subject to slot availability.
+            </p>
+          </article>
+          <article class="hiw__step">
+            <div class="hiw__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l2.4 7.4h7.6l-6 4.6 2.3 7.4-6.3-4.6-6.3 4.6 2.3-7.4-6-4.6h7.6z"></path>
+              </svg>
+            </div>
+            <h3>3. We Transform Your Space</h3>
+            <p>
+              Our crew arrives 3–5 hours before your celebration to build the entire installation cleanly—and returns the next day to collect rental frames.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust & Reputation Strip -->
+    <section class="trust-band section-sm">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="trust-card">
+            <div class="trust-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h3>5.0+ Average Client Rating</h3>
+            <p class="trust-quote">
+              “With 6+ years of hands-on event craftsmanship and thousands of celebrated milestones, every arch, floral garland, and backdrop is finished to editorial standards.”
+            </p>
+            <span class="trust-meta"><span data-brand-title>Vigu Celebration</span> Quality Guarantee</span>
+          </div>
+          <div class="trust-card">
+            <div class="trust-card__metric">6+ Years</div>
+            <h3>Specialized Event Artistry</h3>
+            <p>
+              Experienced across private theatre screenings, intimate apartment surprises, grand banquet halls, traditional pooja spaces, and corporate activations.
+            </p>
+          </div>
+          <div class="trust-card">
+            <div class="trust-card__metric">114+</div>
+            <h3>Documented Real Setups</h3>
+            <p>
+              Every photograph in our decor catalog represents real installations—transparent pricing with zero hidden surprise fees.
+            </p>
+          </div>
+          <div class="trust-card">
+            <div class="trust-card__metric">Same-Day</div>
+            <h3>Rapid Turnaround Ready</h3>
+            <p>
+              Last-minute birthday or anniversary? Call or WhatsApp <a href="tel:+916360411377" data-phone-link data-phone-text>+91 63604 11377</a> for immediate availability checks.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real Celebrations Portfolio Gallery -->
+    <section class="portfolio section" id="portfolio">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="tag">PORTFOLIO ARCHIVE</span>
+          <h2>Real Celebrations We&rsquo;ve Styled</h2>
+          <p class="section-subtitle">
+            Browse real installations across Birthday Decor, Kids Entertainments, Traditional Flowers, and Corporate Events. Click any photo to inspect or request that exact look.
+          </p>
+        </div>
+
+        <div class="portfolio__tabs" id="portfolioTabs" role="tablist" aria-label="Portfolio categories">
+          <button type="button" class="portfolio-tab is-active" data-filter="all" role="tab" aria-selected="true">All Showcase</button>
+          <button type="button" class="portfolio-tab" data-filter="theatre" role="tab" aria-selected="false">Private Theatre</button>
+          <button type="button" class="portfolio-tab" data-filter="birthday" role="tab" aria-selected="false">Birthday Decorations</button>
+          <button type="button" class="portfolio-tab" data-filter="entertainment" role="tab" aria-selected="false">Entertainments</button>
+          <button type="button" class="portfolio-tab" data-filter="flowers" role="tab" aria-selected="false">Flower Decorations</button>
+          <button type="button" class="portfolio-tab" data-filter="corporate" role="tab" aria-selected="false">Corporate / Private</button>
+        </div>
+
+        <div class="portfolio__grid" id="portfolioGrid"></div>
+
+        <div class="section-footer-cta">
+          <button type="button" class="btn-navy-outline" id="loadMoreGalleryBtn">Load More Installations</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Need To Know & Cancellation Policies -->
+    <section class="policies section-sm" id="policies">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="tag">TRANSPARENT GUIDELINES</span>
+          <h2>Need To Know &amp; Booking Policies</h2>
+        </div>
+
+        <div class="policies__grid">
+          <article class="policy-card">
+            <h3>Need To Know Before Your Setup</h3>
+            <ul class="policy-list">
+              <li>
+                <strong>Setup Window (3–5 Hours):</strong> Please reserve a 3 to 5 hour setup slot prior to your event start time so our decorators can install cleanly without rushing.
+              </li>
+              <li>
+                <strong>Rental Materials &amp; Next-Day Collection:</strong> Backdrops, rings, neon signs, pedestals, and structural props are provided on rent and collected the next day. Clients bear responsibility for rented items until pickup.
+              </li>
+              <li>
+                <strong>Venue Readiness:</strong> Please arrange a nearby power source/extension board and ladders if elevated rigging is required. Inform our team in advance if the venue is outdoors.
+              </li>
+              <li>
+                <strong>Outdoor Balloon Care:</strong> For daytime or outdoor celebrations, we recommend adding our optional <em>Balloon Shine Enhancer</em> to keep latex glossy under sunlight.
+              </li>
+            </ul>
+          </article>
+
+          <article class="policy-card">
+            <h3>Cancellation &amp; Refund Policy</h3>
+            <ul class="policy-list">
+              <li>
+                <strong>More than 24 Hours Before Event:</strong> Eligible for a <strong>90% refund</strong> of the booking amount.
+              </li>
+              <li>
+                <strong>12 to 24 Hours Before Event:</strong> Eligible for a <strong>50% refund</strong> as materials and crew slots are already allocated.
+              </li>
+              <li>
+                <strong>Less than 12 Hours Before Event:</strong> <strong>No refund</strong> applies once our team and inventory are dispatched.
+              </li>
+              <li>
+                <strong>Peak Festive Dates:</strong> Cancellations are not permitted on <strong>February 13–14 (Valentine&rsquo;s)</strong> or <strong>Karva Chauth</strong> due to high seasonal demand.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Dual-Band Footer -->
+  <footer class="footer">
+    <div class="footer__newsletter">
+      <div class="container footer__newsletter-inner">
+        <div>
+          <h2>Plan With <span data-brand-title>Vigu Celebration</span></h2>
+          <p>Drop your number or email and our lead stylist will reach out with custom moodboards &amp; slot availability.</p>
+        </div>
+        <form class="footer__newsletter-form" id="quickCallbackForm">
+          <input
+            type="text"
+            id="callbackContactInput"
+            placeholder="Your phone number or email..."
+            required
+            aria-label="Phone number or email"
+          />
+          <button type="submit">REQUEST CALLBACK</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer__main">
+      <div class="container footer__grid">
+        <div>
+          <div class="footer__brand-title" data-brand-title>Vigu Celebration</div>
+          <p class="footer__brand-desc" id="footerBrandDesc">
+            Private celebration theatre suites, luxury balloon artistry, themed birthday worlds, traditional florals, and corporate event styling. Trusted by thousands of happy hosts with a 5.0&#9733; average rating.
+          </p>
+          <div class="footer__socials">
+            <a
+              href="https://www.instagram.com/balloon__masters?utm_source=qr&igsh=MTR5bjVzY3F3eTV5Zg=="
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-circle"
+              data-insta-link
+              aria-label="Instagram"
+              title="Instagram"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a
+              href="https://wa.me/916360411377"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-circle"
+              data-wa-link
+              aria-label="Chat on WhatsApp"
+              title="Chat on WhatsApp"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+            </a>
+            <a
+              href="tel:+916360411377"
+              class="social-circle"
+              data-phone-link
+              aria-label="Call Vigu Celebration"
+              title="Call Vigu Celebration"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Collections</h4>
+          <ul class="footer__links">
+            <li><a href="#cat-kids-birthday">Kids &amp; Birthday Decor</a></li>
+            <li><a href="#cat-themes">Theme Installations</a></li>
+            <li><a href="#cat-anniversary">Anniversary &amp; Romantic</a></li>
+            <li><a href="#cat-baby">Oh Baby &amp; Baby Shower</a></li>
+            <li><a href="#cat-haldi-house">Haldi &amp; Mehndi</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Services &amp; Info</h4>
+          <ul class="footer__links">
+            <li><a href="#cat-housewarming">House Warming Florals</a></li>
+            <li><a href="#cat-addons">Photography &amp; Activities</a></li>
+            <li><a href="#budget-planner">Budget Estimator</a></li>
+            <li><a href="#portfolio">Real Celebrations Gallery</a></li>
+            <li><a href="#policies">Setup &amp; Cancellation Policy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact Atelier</h4>
+          <ul class="footer__contact">
+            <li>
+              <span>Phone &amp; WhatsApp</span>
+              <a href="tel:+916360411377" data-phone-link data-phone-text>+91 63604 11377</a>
+            </li>
+            <li id="footerEmailRow" hidden>
+              <span>Email</span>
+              <a href="mailto:" id="footerEmailLink"></a>
+            </li>
+            <li>
+              <span>Location</span>
+              <p id="footerLocationText">Serving Homes, Banquets &amp; Corporate Venues</p>
+            </li>
+            <li>
+              <span>Instagram</span>
+              <a href="https://www.instagram.com/balloon__masters?utm_source=qr&igsh=MTR5bjVzY3F3eTV5Zg==" id="footerInstaLink" target="_blank" rel="noopener noreferrer">@balloon__masters</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer__bottom">
+        <span>&copy; 2026 <span data-brand-title>Vigu Celebration</span>. All rights reserved.</span>
+        <span><span data-brand-tagline>Private Theatre &amp; Event Atelier</span> &bull; <a href="./admin.html" class="footer-admin-link">Owner Login</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp FAB & Back-to-Top -->
+  <a
+    href="https://wa.me/916360411377?text=Hi%20Vigu%20Celebration!%20I%20would%20like%20to%20inquire%20about%20a%20private%20theatre%20or%20event%20decoration."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-fab"
+    data-wa-link
+    aria-label="Chat on WhatsApp"
+    title="Chat with Vigu Celebration on WhatsApp"
+  >
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.141 5.266-1.375c1.469.797 3.125 1.219 4.766 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.297-4.984-4.344-5.141-4.547-.141-.203-1.219-1.625-1.219-3.094s.766-2.188 1.047-2.484c.266-.297.594-.375.797-.375h.578c.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.516-.156.188-.328.406-.469.547-.156.156-.328.328-.141.656.188.328.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.625 1.609.328.156.516.125.703-.094.188-.219.813-.953 1.031-1.281.219-.328.438-.266.734-.156.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z" />
+    </svg>
+    <span class="whatsapp-fab__dot" aria-hidden="true"></span>
+  </a>
+
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top" hidden>
+    &#8593;
+  </button>
+
+  <!-- Booking / Consultation Modal -->
+  <div class="modal-backdrop" id="bookingModal" hidden role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeBookingModal" aria-label="Close modal">&times;</button>
+      <span class="tag">RESERVE YOUR DATE</span>
+      <h2 id="bookingModalTitle">Book Celebration Setup</h2>
+      <p class="modal-subtitle" id="bookingModalSubtitle">
+        Complete your event details below to send an instant pre-filled booking request via WhatsApp.
+      </p>
+
+      <div class="modal-preview" id="modalPackagePreview" hidden>
+        <img id="modalPackageImg" src="" alt="" />
+        <div>
+          <strong id="modalPackageName"></strong>
+          <div id="modalPackagePrice" class="modal-package-price"></div>
+        </div>
+      </div>
+
+      <form id="bookingModalForm" class="modal-form">
+        <div class="form-row">
+          <div>
+            <label for="bookName">Your Name *</label>
+            <input type="text" id="bookName" required placeholder="e.g. Aarav / Priya" />
+          </div>
+          <div>
+            <label for="bookPhone">Phone / WhatsApp *</label>
+            <input type="tel" id="bookPhone" required placeholder="+91 98XXXXXXXX" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div>
+            <label for="bookDate">Event Date *</label>
+            <input type="date" id="bookDate" required />
+          </div>
+          <div>
+            <label for="bookVenue">Venue Setting</label>
+            <select id="bookVenue">
+              <option value="Vigu Private Theatre Suite">Vigu Private Theatre Suite</option>
+              <option value="Indoor (Home / Apartment)">Indoor (Home / Apartment)</option>
+              <option value="Indoor (Banquet / Party Hall)">Indoor (Banquet / Party Hall)</option>
+              <option value="Outdoor (Terrace / Lawn / Garden)">Outdoor (Terrace / Lawn)</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label for="bookCity">Area / City &amp; Notes</label>
+          <textarea id="bookCity" rows="3" placeholder="Share venue locality, preferred balloon colors, or custom theme requests..."></textarea>
+        </div>
+        <div class="modal-actions">
+          <button type="submit" class="btn-primary full-width">Continue to WhatsApp (<span data-phone-text>+91 63604 11377</span>)</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Portfolio Lightbox Modal -->
+  <div class="modal-backdrop lightbox-backdrop" id="lightboxModal" hidden role="dialog" aria-modal="true" aria-label="Installation preview">
+    <div class="lightbox-card">
+      <button type="button" class="modal-close" id="closeLightboxBtn" aria-label="Close preview">&times;</button>
+      <button type="button" class="lightbox-nav lightbox-nav--prev" id="lightboxPrevBtn" aria-label="Previous photo">&#8249;</button>
+      <img id="lightboxImg" src="" alt="Vigu Celebration Installation" />
+      <button type="button" class="lightbox-nav lightbox-nav--next" id="lightboxNextBtn" aria-label="Next photo">&#8250;</button>
+      <div class="lightbox-caption">
+        <div>
+          <span class="tag" id="lightboxCategoryTag"></span>
+          <strong id="lightboxTitle"></strong>
+        </div>
+        <button type="button" class="btn-primary" id="lightboxInquireBtn">Book This Look</button>
+      </div>
+    </div>
+  </div>
+
+  <script defer src="./js/data.js"></script>
+  <script defer src="./js/app.js"></script>
+</body>
+</html>

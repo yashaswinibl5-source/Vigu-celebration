@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bgL" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111e30"/>
+      <stop offset="100%" stop-color="#09131e"/>
+    </linearGradient>
+    <linearGradient id="screenL" x1="120" y1="68" x2="680" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fbf3dc"/>
+      <stop offset="100%" stop-color="#dfc076"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgL)"/>
+  <!-- Wide Cinema Projection -->
+  <rect x="108" y="64" width="584" height="252" rx="10" fill="#070e17" stroke="#c9a84c" stroke-width="2.5"/>
+  <rect x="122" y="78" width="556" height="224" rx="4" fill="url(#screenL)"/>
+  <text x="400" y="182" text-anchor="middle" fill="#0d1b2a" font-family="Georgia, serif" font-size="28" letter-spacing="4">FAMILY &amp; FRIENDS</text>
+  <text x="400" y="218" text-anchor="middle" fill="#3a4a5c" font-family="sans-serif" font-size="15" letter-spacing="5">CINEMA PARTY LOUNGE</text>
+  <!-- Tiered Lounge Recliners -->
+  <rect x="96" y="366" width="608" height="48" rx="12" fill="#1e3148" stroke="#c9a84c" stroke-opacity="0.3"/>
+  <rect x="124" y="424" width="552" height="58" rx="14" fill="#273e5a" stroke="#c9a84c" stroke-opacity="0.4"/>
+  <!-- Festive Balloon Garland Framing -->
+  <circle cx="88" cy="180" r="28" fill="#c9a84c" fill-opacity="0.8"/>
+  <circle cx="72" cy="224" r="24" fill="#f7f4ef" fill-opacity="0.9"/>
+  <circle cx="98" cy="264" r="26" fill="#e8c97a" fill-opacity="0.85"/>
+  <circle cx="712" cy="180" r="28" fill="#c9a84c" fill-opacity="0.8"/>
+  <circle cx="728" cy="224" r="24" fill="#f7f4ef" fill-opacity="0.9"/>
+  <circle cx="702" cy="264" r="26" fill="#e8c97a" fill-opacity="0.85"/>
+  <!-- Cake & Celebration Console -->
+  <rect x="330" y="494" width="140" height="34" rx="8" fill="#132234" stroke="#c9a84c" stroke-width="1.5"/>
+  <rect x="378" y="472" width="44" height="22" rx="4" fill="#f7f4ef"/>
+  <rect x="386" y="460" width="28" height="12" rx="3" fill="#e8c97a"/>
+  <text x="400" y="564" text-anchor="middle" fill="#e8c97a" font-family="sans-serif" font-size="14" letter-spacing="3">VIGU CELEBRATION &#8226; SAMPLE PREVIEW</text>
+</svg>
